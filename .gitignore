@@ -1,0 +1,28 @@
+# =============================================================================
+# .gitignore en modo WHITELIST
+# -----------------------------------------------------------------------------
+# Este es un proyecto de fangame (La Base de Sky) con assets con copyright.
+# El repositorio publica SOLO el plugin AI_Improvements y los archivos de repo.
+# Estrategia: ignorar TODO por defecto y des-ignorar explícitamente lo permitido.
+#
+# IMPORTANTE: se des-ignoran los 4 archivos públicos del plugin uno a uno
+# (NO la carpeta entera), porque conviven con documentación interna de
+# desarrollo (PENDIENTES.md, PRUEBAS_HANDLERS.md, etc.) que NO debe publicarse.
+# =============================================================================
+
+# Ignorar todo por defecto
+/*
+
+# Permitir los archivos del repositorio en la raíz
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+
+# Permitir la carpeta del plugin, pero solo los 4 archivos públicos
+!/AI_Improvements/
+/AI_Improvements/*
+!/AI_Improvements/001_ai_improvements.rb
+!/AI_Improvements/meta.txt
+!/AI_Improvements/GUIA_MEJORAS.md
+!/AI_Improvements/ESTADO_PLUGIN.md

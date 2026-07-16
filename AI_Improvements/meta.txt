@@ -1,0 +1,5 @@
+Name = AI Improvements
+Version = 1.0
+Essentials = 21
+Link = https://github.com/r1p2r1p/AI_Improvements
+Credits = vlxj97, La Base de Sky
